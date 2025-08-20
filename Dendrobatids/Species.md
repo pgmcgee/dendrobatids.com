@@ -1,0 +1,38 @@
+- Dendrobatidae
+	- Colostethinae
+		- Ameerega
+		- Colostethus
+		- Epipedobates
+		- Leucostethus
+		- Silverstoneia
+	- Dendrobatinae
+		- Adelphobates
+		- Andinobates
+		- Dendrobates
+		- Excidobates
+		- Minyobates
+		- Oophaga
+		- Phyllobates
+		- Ranitomeya
+			- [[Ranitomeya aetherea]]
+			- [[Ranitomeya amazonica]]
+			- [[Ranitomeya aquamarina]]
+			- [[Ranitomeya benedicta]]
+			- [[Ranitomeya cyanovittata]]
+			- [[Ranitomeya defleri]]
+			- [[Ranitomeya fantastica]]
+			- [[Ranitomeya flavovittata]]
+			- [[Ranitomeya imitator]]
+			- [[Ranitomeya reticulata]]
+			- [[Ranitomeya sirensis]]
+			- [[Ranitomeya summersi]]
+			- [[Ranitomeya toraro]]
+			- [[Ranitomeya uakarii]]
+			- [[Ranitomeya vanzolinii]]
+			- [[Ranitomeya variabilis]]
+			- [[Ranitomeya ventrimaculata]]
+			- [[Ranitomeya yavaricola]]
+	- Hyloxalinae 
+		- Ectopoglossus
+		- Hyloxalus
+		- Paruwrobates
